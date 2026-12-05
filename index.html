@@ -1054,8 +1054,8 @@ footer p{max-width:720px;margin:0 auto}
     $("error").textContent = "";
     if (res.prueba) {
       const pn = { nombre: "Papá Noel", dep: "Polo Norte" };
-      const t = 1 + Math.floor(Math.random() * (K.RETOS.length - 1));
-      actual = { saludo: "elfo de pruebas", nombre: pn.nombre, dep: pn.dep, reto: K.textoReto(t, pn), prueba: true };
+      // Igual que el sorteo de verdad: sin reto, solo el nombre.
+      actual = { saludo: "elfo de pruebas", nombre: pn.nombre, dep: pn.dep, reto: K.textoReto(0, pn), prueba: true };
     } else {
       const p = K.PERSONAS[res.r];
       actual = { saludo: K.PERSONAS[res.g].saludo, nombre: p.nombre, dep: p.dep, reto: K.textoReto(res.t, p) };
